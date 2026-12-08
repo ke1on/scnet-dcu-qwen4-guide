@@ -1,0 +1,16 @@
+.gitignore
+  h_afd17b7c21904a 1-6
+README.md
+  h_afd17b7c21904a 1-207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e60c51caec43e144af913f60eda9f02933eea378",
+  "prompts": {},
+  "humans": {
+    "h_afd17b7c21904a": {
+      "author": "ke1on <2945360136@qq.com>"
+    }
+  }
+}
